@@ -1,22 +1,22 @@
 # LAB2
 
-
-
    **Lab 2 – Neural Network - Perceptron**
 
- 
-
-1. Consider a neuron with 2 inputs, 1 output, and a threshold activation function. If the two weights are w1 = 1 and w2 = 1, and the bias is b = −1.5, then what is the output for input (0, 0)? What about for inputs (1, 0), (0, 1), and (1, 1)? Draw the discriminant function for this function, and write down its equation. Does it correspond to any particular logic gate?  (No coding)
+> Consider a neuron with 2 inputs, 1 output, and a threshold activation function. If the two weights are w1 = 1 and w2 = 1, and the bias is b = −1.5, then what is the output for input (0, 0)? What about for inputs (1, 0), (0, 1), and (1, 1)? Draw the discriminant function for this function, and write down its equation. Does it correspond to any particular logic gate?  (No coding)
 
 ### Setting Up the Neuron
 
-
-
 For a threshold (step) activation function, the neuron computes:
+
+
 $$
 z = w_1x_1 + w_2x_2 + b
 $$
-With$w_1 = 1$,$w_2 = 1$,$b = -1.5$:
+
+
+With $w_1 = 1$, $w_2 = 1$, $b = -1.5$:
+
+
 $$
 z = x_1 + x_2 - 1.5
 $$
@@ -71,10 +71,6 @@ This neuron implements the **AND gate**:
 | 1     | 1     | 1    | 1             |
 
 The outputs match exactly, confirming that this simple perceptron with these weights and bias realizes the **logical AND** function. This works because AND is linearly separable — a single straight line can separate the "1" case from the "0" cases — which is exactly what a single-layer perceptron with a threshold activation is capable of representing (unlike XOR, which is *not* linearly separable and cannot be implemented by a single perceptron).
-
-------------------
-
-
 
 2. Work out the Perceptrons that construct logical NOT, NAND, and NOR of their inputs. (No coding)
 
