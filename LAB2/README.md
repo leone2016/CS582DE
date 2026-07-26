@@ -1,4 +1,4 @@
-# Lab 2 – Neural Network - Perceptron**
+# Lab 2 – Neural Network - Perceptron
 
 > #### 1. Consider a neuron with 2 inputs, 1 output, and a threshold activation function. If the two weights are w1 = 1 and w2 = 1, and the bias is b = −1.5, then what is the output for input (0, 0)? What about for inputs (1, 0), (0, 1), and (1, 1)? Draw the discriminant function for this function, and write down its equation. Does it correspond to any particular logic gate?  (No coding)
 

@@ -1,0 +1,9 @@
+function yhat = salidaRN(X,W1,W2)
+Xaum = [ones(size(X,1),1),X];
+S2 = Xaum*W1';
+A2 = 1 ./ (1 + exp(-S2));
+Aaum_2 = [ones(size(A2,1),1),A2];
+S3=Aaum_2*W2';
+A3 = 1 ./ (1 + exp(-S3));
+[~,I]=max(A3,[],2);
+yhat=I;
