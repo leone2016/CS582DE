@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Playlist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="ri-play-list-2-fill"></i> Mi Playlist</h2>
+                <div class="stats">
+                    <span id="watched-count">0</span> / <span id="total-count">0</span> vistos
+                </div>
+            </div>
+            <div class="playlist-container" id="playlist">
+                <!-- Items will be injected here via JS -->
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <h1 id="current-title">Selecciona un video</h1>
+                <div class="actions">
+                    <button id="btn-toggle-watched" class="btn btn-outline" disabled>
+                        <i class="ri-check-line"></i> Marcar como visto
+                    </button>
+                </div>
+            </header>
+
+            <div class="video-wrapper">
+                <div class="iframe-container" id="iframe-container">
+                    <div class="placeholder">
+                        <i class="ri-vidicon-line"></i>
+                        <p>El video aparecerá aquí</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls-panel">
+                <div class="note-section">
+                    <h3><i class="ri-time-line"></i> Guardar Progreso / Notas</h3>
+                    <p class="helper-text">Ingresa el tiempo en formato <strong>MM:SS</strong> (ej. 01:01) o en <strong>segundos</strong> (ej. 61) para que el video continúe desde ahí la próxima vez. Además puedes agregar notas opcionales.</p>
+                    <div class="input-group">
+                        <input type="text" id="time-input" placeholder="Tiempo (ej: 02:01)" style="flex: 0 0 150px;" disabled>
+                        <input type="text" id="progress-input" placeholder="Notas adicionales..." disabled>
+                        <button id="btn-save-progress" class="btn btn-primary" disabled>Guardar</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Cargamos los datos desde data.js en lugar de JSON para evitar problemas de red/CORS locales -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
